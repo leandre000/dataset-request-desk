@@ -15,6 +15,8 @@ from app.api.users import router as users_router
 from app.core.config import get_settings
 from app.core.logging import AccessLogMiddleware
 
+import utils.transport
+import utils.session
 # Configure structured logging
 logging.basicConfig(
     level=logging.INFO,
